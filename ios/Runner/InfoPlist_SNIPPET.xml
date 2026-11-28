@@ -1,0 +1,45 @@
+<!-- iOS Info.plist Permission Snippets -->
+<!-- Add these keys inside the <dict> tag in ios/Runner/Info.plist -->
+
+<!--
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Ridex needs your location to show your position on the map and find nearby rides.</string>
+
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+<string>Ridex needs background location access to track your ride and trigger arrival alarms.</string>
+
+<key>NSLocationAlwaysUsageDescription</key>
+<string>Ridex uses your location in the background to monitor driver arrival for the alarm feature.</string>
+
+<key>UIBackgroundModes</key>
+<array>
+    <string>audio</string>
+    <string>fetch</string>
+    <string>location</string>
+    <string>remote-notification</string>
+</array>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>Ridex may use the microphone for in-app calls.</string>
+
+<key>io.flutter.embedded_views_preview</key>
+<true/>
+-->
+
+<!-- Google Maps API Key for iOS -->
+<!-- In ios/Runner/AppDelegate.swift, add: -->
+<!--
+import GoogleMaps
+
+@main
+@objc class AppDelegate: FlutterAppDelegate {
+  override func application(
+    _ application: UIApplication,
+    didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
+  ) -> Bool {
+    GMSServices.provideAPIKey("YOUR_GOOGLE_MAPS_API_KEY")
+    GeneratedPluginRegistrant.register(with: self)
+    return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+}
+-->
